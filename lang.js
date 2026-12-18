@@ -19,7 +19,7 @@
     'change.title': { en: 'Partners change. Your business keeps running.', de: 'Partner wechseln. Ihr Geschäft läuft weiter.' },
     'change.desc': { en: 'An AI provider goes down, a supplier discontinues a product, a service partner ends the contract. Your processes, rules and experience belong to you, not to the partner. You replace the partner; your team\'s know-how stays. Switching AI providers is a configuration change.', de: 'Ein KI-Anbieter fällt aus, ein Lieferant stellt ein Produkt ein, ein Dienstleister kündigt den Vertrag. Ihre Abläufe, Regeln und Erfahrungswerte gehören Ihnen, nicht dem Partner. Sie tauschen den Partner aus, das Wissen Ihres Fachbereichs bleibt. Den KI-Anbieter wechseln Sie per Konfiguration.' },
     'change.tags': { en: '<span class="usp-tag usp-free">No lock-in</span> <span class="usp-tag usp-data">Your data stays yours</span>', de: '<span class="usp-tag usp-free">Kein Lock-in</span> <span class="usp-tag usp-data">Ihre Daten bleiben Ihre</span>' },
-    'teaser.text': { en: 'In conversation and projects with: a tour operator, an insurance IT service provider, a plant engineering company, an online education entrepreneur.', de: 'Im Gespräch und in Projekten mit: einem Reiseveranstalter, einem IT-Dienstleister für Versicherungen, einem Anlagenbauer, einer Online-Bildungsunternehmerin.' },
+    'teaser.text': { en: 'In conversation with: a tour operator, an insurance IT service provider, a plant engineering company, an online education entrepreneur.', de: 'Im Gespräch mit: einem Reiseveranstalter, einem IT-Dienstleister für Versicherungen, einem Anlagenbauer, einer Online-Bildungsunternehmerin.' },
     'pain.title': { en: 'Sound familiar?', de: 'Kennen Sie das?' },
     'pain.1': { en: 'Every business change turns into an IT project: ticket, quote, queue.', de: 'Jede fachliche Änderung wird ein IT-Projekt: Ticket, Angebot, Warteschlange.' },
     'pain.2': { en: 'Your standard software sets the pace, not your business.', de: 'Die Standardsoftware gibt den Takt vor, nicht Ihr Geschäft.' },
@@ -33,7 +33,7 @@
     'tun.2.title': { en: 'Expose dependencies', de: 'Abhängigkeiten sichtbar machen' },
     'tun.2.desc': { en: 'Where do standard software, vendors, partners or interfaces slow you down?', de: 'Wo bremsen Standardsoftware, Dienstleister, Partner oder Schnittstellen?' },
     'tun.3.title': { en: 'Build independence', de: 'Eigenständigkeit aufbauen' },
-    'tun.3.desc': { en: 'Business applications on 3cors, a framework you own. Your team learns along and takes over.', de: 'Fachanwendungen auf 3cors, einem Framework, das Ihnen gehört. Ihr Team lernt mit und übernimmt.' },
+    'tun.3.desc': { en: 'Business applications on 3cors, a platform you own. Your team learns along and takes over.', de: 'Fachanwendungen auf 3cors, einer Plattform, die Ihnen gehört. Ihr Team lernt mit und übernimmt.' },
     'nav.szenarien': { en: 'Examples', de: 'Beispiele' },
 
     // Nav
@@ -117,8 +117,8 @@
     },
     'marken.hcai.link': { en: 'Explore the Framework →', de: 'Framework entdecken →' },
     'marken.3cors.desc': {
-      en: 'Our AI platform built on open source. Resilience and traceability through three cores: Intelligence, Memory, Billing. Self-hosted, GDPR-ready, zero lock-in.',
-      de: 'Unsere KI-Plattform auf Open-Source-Basis. Resilienz und Nachvollziehbarkeit durch drei Kerne: Intelligence, Memory, Billing. Self-Hosted, DSGVO-konform, kein Lock-in.'
+      en: 'Our AI platform built on open source. Resilience and traceability through three cores: Intelligence, Memory, Billing. Self-hosted, designed for GDPR compliance, zero lock-in.',
+      de: 'Unsere KI-Plattform auf Open-Source-Basis. Resilienz und Nachvollziehbarkeit durch drei Kerne: Intelligence, Memory, Billing. Self-Hosted, für DSGVO-Betrieb ausgelegt, kein Lock-in.'
     },
     'marken.3cors.link': { en: 'Visit the Platform →', de: 'Zur Plattform →' },
 
@@ -213,7 +213,7 @@
     'fw.cost.desc': { en: 'Pick an example service to see a representative cost breakdown across the hcai layers.', de: 'Wähle einen Beispiel-Service, um eine repräsentative Kostenaufschlüsselung über die hcai-Schichten zu sehen.' },
 
     'fw.auto.title': { en: 'The Automation Engine', de: 'Die Automatisierungs-Engine' },
-    'fw.auto.sub': { en: 'A self-regulating system that ensures value commitments are met.', de: 'Ein selbstregulierendes System, das die Einhaltung von Wertzusagen sicherstellt.' },
+    'fw.auto.sub': { en: 'A self-regulating system that monitors and steers delivery on value commitments.', de: 'Ein selbstregulierendes System, das die Einhaltung von Wertzusagen überwacht und steuert.' },
     'fw.auto1.title': { en: '1. AI Verifier Monitors', de: '1. KI-Verifier überwacht' },
     'fw.auto1.desc': { en: 'An AI system continuously collects performance data (Evidence) and compares it to the signed Value-CorIM.', de: 'Ein KI-System sammelt kontinuierlich Leistungsdaten (Evidence) und vergleicht sie mit dem signierten Value-CorIM.' },
     'fw.auto2.title': { en: '2. Deviation Detected', de: '2. Abweichung erkannt' },
